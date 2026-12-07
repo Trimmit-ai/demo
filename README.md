@@ -28,12 +28,11 @@ Most of what you pasted never needed to be there. Repeated headers and footers o
 
 ## Watch the demo
 
-<!-- For an inline video player: edit this file on github.com, drag video/trimmit-demo.mp4 onto this spot, and replace the picture below with the link GitHub gives you. See UPLOAD-GUIDE.md. -->
 <p align="center">
-  <a href="video/trimmit-demo.mp4"><img src="assets/brand/video-poster.png" alt="Play the Trimmit demo video" width="100%"></a>
+  <a href="https://trimmit.ai/tour"><img src="assets/brand/video-poster.png" alt="Play the narrated Trimmit tour on trimmit.ai" width="100%"></a>
 </p>
 
-<p align="center"><sub>A narrated tour of Trimmit (2:34, sound on), recorded from the real extension. Click the picture to play.</sub></p>
+<p align="center"><sub>A narrated tour of Trimmit (2:34, sound on), recorded from the real extension. <a href="https://trimmit.ai/tour"><b>Watch it on trimmit.ai</b></a>, with chapters and captions.</sub></p>
 
 <p align="center">
   <img src="assets/gifs/drop-and-trim.gif" alt="A PDF is dropped onto the Trimmit panel and cleaned: 3,349 tokens become 1,024." width="49%">
