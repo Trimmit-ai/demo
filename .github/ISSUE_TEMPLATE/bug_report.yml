@@ -1,0 +1,47 @@
+name: Something is not working
+description: Tell us about a problem with Trimmit.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Trimmit better. **Please do not attach private files, screenshots of private chats, passwords or keys.** Describe the kind of file instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      placeholder: I dropped a 40-page scanned PDF and the panel showed...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: |
+        1. Open the panel
+        2. Drop a ...
+        3. Press Insert
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options: [Chrome, Firefox, Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Trimmit version
+      description: Settings › About
+      placeholder: "1.0.4"
+  - type: input
+    id: filetype
+    attributes:
+      label: Kind of file or page
+      placeholder: PDF, Word, folder of code, web page...

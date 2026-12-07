@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or privacy concern
+    url: mailto:support@trimmit.ai?subject=Security
+    about: Please report security or privacy problems by email, not in a public issue.
+  - name: Email support
+    url: mailto:support@trimmit.ai
+    about: Questions about your own files or account are best sent by email.
+  - name: Trimmit website
+    url: https://trimmit.ai
+    about: The latest news, and where to get Trimmit.

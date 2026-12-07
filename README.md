@@ -33,7 +33,7 @@ Most of what you pasted never needed to be there. Repeated headers and footers o
   <a href="video/trimmit-demo.mp4"><img src="assets/brand/video-poster.png" alt="Play the Trimmit demo video" width="100%"></a>
 </p>
 
-<p align="center"><sub>A short tour of Trimmit, recorded from the real extension. Click the picture to play.</sub></p>
+<p align="center"><sub>A narrated tour of Trimmit (2:34, sound on), recorded from the real extension. Click the picture to play.</sub></p>
 
 <p align="center">
   <img src="assets/gifs/drop-and-trim.gif" alt="A PDF is dropped onto the Trimmit panel and cleaned: 3,349 tokens become 1,024." width="49%">
